@@ -59,7 +59,13 @@
             <div class="navbar-left">
                 <h6 style="color: #800020;"><b><a class="nav-link" href="index.html">Home</a></b></h6>
             </div>
-            <div class="ml-auto">
+            <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="ml-auto nav-links-wrap" id="navLinks">
+                <button class="nav-close" type="button" aria-label="Close menu">
+                    <i class="fas fa-times"></i>
+                </button>
                 <ul class="navbar-nav">
                     <li class="nav-item">
                         <h6 style="color: #800020;"><b><a class="nav-link" href="#papers">Publications</a></b></h6>
@@ -74,12 +80,16 @@
                         <h6 style="color: #800020;"><b><a class="nav-link" href="#talks">Talks</a></b></h6>
                     </li>
                     <li class="nav-item">
+                        <h6 style="color: #800020;"><b><a class="nav-link" href="#communities">Communities</a></b></h6>
+                    </li>
+                    <li class="nav-item">
                         <h6 style="color: #800020;"><b><a class="nav-link" href="blogs">Blog</a></b></h6>
                     </li>
                 </ul>
             </div>
         </div>
     </nav>
+		<div class="nav-backdrop"></div>
 		<div class="container pt-4 allstuffp">
 			<div class="row pt-5 allstuff">
 				<div class="col-lg-9 mx-auto pt-5 about text-justify">
@@ -96,11 +106,11 @@
 										background: linear-gradient(to right, #B22222, #C9A56E);
 										-webkit-background-clip: text;
 										-webkit-text-fill-color: transparent;">
-										AI Reasoning Security & Ethics Researcher
+										AI Trust, Safety & Security Researcher
 									</b>
 
 								  </div>
-								<div class="minor_text">Language Technologies Institute, CMU</div>
+								<div class="minor_text">Foundation AI, Cisco</div>
 									<!-- <a class="menulink" target="_blank" style="color:#404040" href="https://drive.google.com/file/d/1_cFXlDouvh5FlK0Z1MeBlkrb3ZjDaxoO/view?usp=sharing"><i class="ai ai-cv-square ai-1x headtag"></i></a><span class="headtagsep"></span> -->
 									<a class="menulink" target="_blank" style="color:#2873EB" href="https://scholar.google.com/citations?user=uoUygvIAAAAJ&hl=en"><i class="ai ai-google-scholar-square ai-1x headtag"></i></a><span class="headtagsep"></span>
 									<a class="menulink" target="_blank" style="color:#211F1F" href="https://github.com/SupritiVijay"><i class="fab fa-github-square fa-1x headtag"></i></a><span class="headtagsep"></span>
@@ -135,17 +145,23 @@
 					</div>
 					<div class="mainpara">
 						<p class="subpara">
-							I'm currently a Graduate Student at <a class="paralink" href="https://lti.cs.cmu.edu/" target="_blank">LTI, CMU</a>, where I'm advised by <a class="paralink" href="http://www.841.io/" target="_blank">Dr. Fernando Diaz</a>. Prior to this, I worked as a Machine Learning Engineer at <a class="paralink" href="https://business.adobe.com/products/experience-platform/adobe-experience-platform.html" target="_blank"> Adobe's Digital Experience</a> team.
+							I'm a Principal Research Scientist at <a class="paralink" href="https://fdtn.ai/" target="_blank">Foundation AI, Cisco</a>.
+
+							<p class="subpara tldr">
+							<b>TL;DR:</b> Trust, Safety, Security &amp; Privacy (TSSP) &mdash; Small Language Models (SLMs)
 
 							<p class="subpara">
-							In brief, my research interests are centered around making NLP systems more accessible and practical for people all around the world. 
-							This entails delving deep into the intricacies of NLP models, uncovering biases, and critically evaluating their privacy and fairness aspects. 
-							I am also broadly interested in the societal and ethical implications of NLP models (for example - I am curious about whether LLMs are influenced by human-like opinions and behaviors) and the potential harms that emerge in their context.
-							
+							Almost everything a language model can do well, it does because it is large. That has been the pattern of the last few years, but it isn't an explanation, and it leaves a more basic question open: <span class="keyterm">where does a model's capability actually come from?</span> If we could answer that, we could ask whether size is the only way to get it.
+
 							<p class="subpara">
-							In addition to this, I volunteer my time as a Research Lead and Collaborator at <a class="paralink" href="https://www.openmined.org/" target="_blank">OpenMined </a> where I research and develop
-							secure and privacy-preserving AI tools.
-						
+							There are three points at which capability can enter a small model, and I'm interested in all of them. The first is <span class="keyterm">(1) pretraining</span> &mdash; what the model is trained on to begin with, and how it is built. The second is <span class="keyterm">(2) post-training</span>: the data mixtures, training objectives and reinforcement learning methods that turn a small model into a competent one. What I find most interesting here is that these methods often don't transfer between scales, and something that barely helps a large model can be the thing that makes a small one work. The third is <span class="keyterm">(3) compression</span>, where the capability starts in a larger model and has to survive being carried down. Specifically, I work on quantization-aware training, which allows you to train for the capabilities you want to keep.
+
+							<p class="subpara">
+							Each of these is a different answer to the same question. I work on them in the context of AI trust, safety and security &mdash; a field I care deeply about and have been rooted in for most of my research life.
+
+							<p class="subpara">
+							Before this, I completed my Master's at <a class="paralink" href="https://lti.cs.cmu.edu/" target="_blank">LTI, CMU</a>, where I was fortunate to be advised by <a class="paralink" href="https://841.io/" target="_blank">Fernando Diaz</a>, <a class="paralink" href="https://maartensap.com/" target="_blank">Maarten Sap</a>, <a class="paralink" href="https://mireshghallah.github.io/" target="_blank">Niloofar Mireshghallah</a> and <a class="paralink" href="https://zstevenwu.com/" target="_blank">Steven Wu</a>. Prior to that, I worked as a Machine Learning Engineer on <a class="paralink" href="https://business.adobe.com/products/experience-platform/adobe-experience-platform.html" target="_blank">Adobe's Digital Experience</a> team.
+
 							<!-- I am fortunate to have researched with amazing professors (<a class="paralink" href="https://www.cs.cmu.edu/~akhudabu/" target="_blank">Dr. Ashique Khudabuksh</a>, <a class="paralink" href="https://nandofioretto.github.io/" target="_blank">Dr. Ferdinando Fioretto</a>, <a class="paralink" href="https://danielhers.github.io/" target="_blank">Dr. Daniel Hershcovitch</a>, <a class="paralink" href="https://amine-trabelsi.netlify.app/" target="_blank">Dr. Amine Trabelsi</a>, 
 							<a class="paralink" href="https://www.akratisaxena.com/" target="_blank">Dr. Akrati Saxena</a>), research scientists (<a class="paralink" href="https://research.adobe.com/person/aparna-garimella/" target="_blank">Dr. Aparna Garimalla</a>, 
 							<a class="paralink" href="https://sg.linkedin.com/in/saurabhindia87" target="_blank">Dr Saurabh Aggarwal</a>), postdocs (<a class="paralink" href="https://cseweb.ucsd.edu/~fmireshg/" target="_blank">Dr. Niloofar Mireshghallah (Fatemeh)</a>, 
@@ -168,22 +184,81 @@
 
 						<!-- Furthermore, during my undergraduate years, I led as the General Secretary of the <a class="paralink" href="https://researchsocietymit.com/" target="_blank">Research Society MIT</a>. In this role, I led initiatives to foster research awareness and accessibility, organizing events like CSResearch4Freshers and Cognizance, where experienced researchers shared insights to guide newcomers on their research journeys.  -->
 						</p>
-						<p class="subpara">
-							A significant aspect of my life involves advocating for women's rights. In college, I founded a nonprofit organization, <a class="paralink" href="https://felasa-initiative.github.io/" target="_blank">Felasa Initiative</a>, primarily focused on increasing legal awareness among women. We observed that a significant portion of women, including the educated ones, possessed limited knowledge about their legal rights. This served as the driving force behind our initiative. 
-						We are always on the lookout for volunteers who can contribute to this meaningful cause. Feel free to reach out <a class="paralink" href="mailto:felasa.initiative@gmail.com" target="_blank">here</a> :)
+						<div class="callout callout-maroon">
+							You've made it this far 🎉. So let's take a glimpse of my more fun interests as well. Beyond research and various activities, I delight in 🎵 Bollywood music, and 🏊🏻‍♀️ swimming. Additionally, I have a keen interest in 🎭 theatre, a passion I cultivated during college, participating in various dramatic competitions throughout India.
+						</div>
 
-						</p>
-						<p class="subpara">
-						You've made it this far 🎉. So let's take a glimpse of my more fun interests as well. Beyond research and various activities, I delight in 🎵 Bollywood music, and 🏊🏻‍♀️ swimming. Additionally, I have a keen interest in 🎭 theatre, a passion I cultivated during college, participating in various dramatic competitions throughout India.
-						</p>
+						<div id="communities" class="callout">
+							<div class="callout-title">🤝&nbsp; Non-profit communities I'm passionate about</div>
+							<div class="callout-item">
+								<a class="paralink" href="https://felasa-initiative.github.io/" target="_blank">Felasa Initiative</a> <span class="callout-role">— Founder</span><br>
+								A nonprofit I founded in college to increase legal awareness among women. We found that a significant portion of women, including the educated ones, knew very little about their legal rights — that gap was the driving force behind the initiative. We're always looking for volunteers who can contribute to this cause; feel free to reach out <a class="paralink" href="mailto:felasa.initiative@gmail.com">here</a> :)
+							</div>
+							<div class="callout-item">
+								<a class="paralink" href="https://www.openmined.org/" target="_blank">OpenMined</a> <span class="callout-role">— Research Lead &amp; Collaborator</span><br>
+								I volunteered my time researching and developing secure, privacy-preserving AI tools, alongside a wonderful community of open-source contributors.
+							</div>
+						</div>
 
-							
+
 					</div>
 
 					<p class="header pt-5" ><h3 style="color: #800020;"><b>Updates</b></h3></p> 
                 <div style="height:250px;overflow:auto;">
                     <table>
                         <col width="100px">
+                        <tr>
+                            <td><b>Dec 2026:</b></td>
+                            <td><a class="paralink" target="_blank" href="https://llms-cant-keep-secrets.github.io/">Does Safety Molt?</a> was accepted to the <a class="paralink" target="_blank" href="https://wimlworkshop.org/">WiML Workshop</a> at NeurIPS 2026! 🎉</td>
+                        </tr>
+                        <tr>
+                            <td><b>Oct 2026:</b></td>
+                            <td>Our paper, <i>NetWorld: Learning Autonomous Cyber Defence Through World-Model Simulation</i>, got accepted to <a class="paralink" target="_blank" href="https://www.camlis.org/">CAMLIS 2026</a>! Back at CAMLIS for a third year! 🛡️</td>
+                        </tr>
+                        <tr>
+                            <td><b>Oct 2026:</b></td>
+                            <td>Attending <a class="paralink" target="_blank" href="https://colm.cc/">COLM 2026</a> in SF! Happy to meet and talk about long-horizon agentic training, and how we can make cybersecurity evals more intrinsic and user-centric. ☕</td>
+                        </tr>
+                        <tr>
+                            <td><b>Sep 2026:</b></td>
+                            <td>Giving a guest lecture at Stanford for <a class="paralink" target="_blank" href="https://web.stanford.edu/class/msande319/">MS&amp;E 319: Efficient Generative Language Models</a>! 🌲</td>
+                        </tr>
+                        <tr>
+                            <td><b>Aug 2026:</b></td>
+                            <td>In Vegas for <a class="paralink" target="_blank" href="https://x.com/fdtn_ai/status/2084625409975390714">Black Hat 2026</a> to talk about Antares! Happy to chat about vulnerabilities and how AI is reshaping cybersecurity. 🎰</td>
+                        </tr>
+                        <tr>
+                            <td><b>Jul 2026:</b></td>
+                            <td>I led the development and release of <a class="paralink" target="_blank" href="https://cisco-foundation-ai.github.io/antares/">Antares</a>, a family of small language models for vulnerability localization. Yayy! 🚀</td>
+                        </tr>
+                        <tr>
+                            <td><b>Jul 2026:</b></td>
+                            <td>Our paper, <a class="paralink" target="_blank" href="https://arxiv.org/abs/2606.14626">Characterizing Cultural Localization in AI-Generated Stories</a>, was accepted to <a class="paralink" target="_blank" href="https://c3nlp.github.io/">C3NLP</a> at ACL 2026! I'll also be on a panel at the workshop. See you in San Diego! 🌴</td>
+                        </tr>
+                        <tr>
+                            <td><b>May 2026:</b></td>
+                            <td>Attending <a class="paralink" target="_blank" href="https://caisconf.org/">CAIS '26</a> in San Jose to give an oral presentation on our paper, <a class="paralink" target="_blank" href="https://llms-cant-keep-secrets.github.io/">Does Safety Molt?</a> Happy to talk about the emergent behaviours that show up in multi-agent settings! 🎤</td>
+                        </tr>
+                        <tr>
+                            <td><b>Mar 2026:</b></td>
+                            <td>Attending <a class="paralink" target="_blank" href="https://www.rsaconference.com/">RSA Conference 2026</a> in SF! Always up for a coffee and a chat about AI for security. ☕</td>
+                        </tr>
+                        <tr>
+                            <td><b>Jan 2026:</b></td>
+                            <td>Started full-time as an AI Research Scientist at <a class="paralink" target="_blank" href="https://fdtn.ai/">Foundation AI, Cisco</a>! 👩🏻‍💻</td>
+                        </tr>
+                        <tr>
+                            <td><b>Dec 2025:</b></td>
+                            <td>Graduated early from <a class="paralink" target="_blank" href="https://lti.cs.cmu.edu/">LTI, CMU</a>! 🎓</td>
+                        </tr>
+                        <tr>
+                            <td><b>Nov 2025:</b></td>
+                            <td>Went to Austin for Amazon's bug bounty program, where my team and I won Best Team and a $10,000 cash prize! 🏆</td>
+                        </tr>
+                        <tr>
+                            <td><b>Oct 2025:</b></td>
+                            <td>Presented my internship project at <a class="paralink" target="_blank" href="https://www.camlis.org/">CAMLIS '25</a> in DC! 🎉</td>
+                        </tr>
                         <tr>
                             <td><b>Aug 2025:</b></td>
                             <td>Starting my last semester in CMU! 📚</td>
@@ -305,20 +380,138 @@
 
 
 					<div id="papers" class="subtitle_text">PUBLICATIONS</div>
+					<div class="year-filter" id="yearFilter" role="group" aria-label="Filter publications by year"></div>
+
+					<div class="pt-4">
+						<h4><b>Technical Reports</b></h4>
+					</div>
+					<div class="row">
+						<div class="col-lg-12">
+							<div class="talk my-2 pl-2" data-year="2026">
+								<span class="papertitle"><a href="https://arxiv.org/abs/2608.02407" target="_blank"> Antares: Foundation Models for Agentic Vulnerability Localization </a></span><br>
+								<div class="d-flex align-items-end">
+									<span class="authors"><span class="thisauthor"> Supriti Vijay</span>, Aman Priyanshu, Didier Chapoteau, Arthur Goldblatt, ..., Amin Karbasi </span>
+									<span class="ml-auto tagspan">
+										<a class="tag" href="https://arxiv.org/pdf/2608.02407" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Paper PDF">PDF</a><span class="tagsep">●</span>
+										<a class="tag" href="https://cisco-foundation-ai.github.io/antares/" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Website">WEBSITE</a><span class="tagsep">●</span>
+										<a class="tag" href="https://huggingface.co/collections/fdtn-ai/antares" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Model Collection">MODELS</a>
+									</span>
+								</div>
+							</div>
+						</div>
+
+						<div class="col-lg-12">
+							<div class="talk my-2 pl-2" data-year="2026">
+								<span class="papertitle"><a href="https://arxiv.org/abs/2609.15939" target="_blank"> Vulnerability Localization Benchmark: Measuring Agentic Security Analysis at Repository Scale </a></span><br>
+								<div class="d-flex align-items-end">
+									<span class="authors"> Aman Priyanshu, <span class="thisauthor"> Supriti Vijay</span>, Kimia Majd, Xuhong He, ..., Amin Karbasi </span>
+									<span class="ml-auto tagspan">
+										<a class="tag" href="https://arxiv.org/pdf/2609.15939" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Paper PDF">PDF</a><span class="tagsep">●</span>
+										<a class="tag" href="https://arxiv.org/abs/2609.15939" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Paper Abstract">ABS</a><span class="tagsep">●</span>
+										<a class="tag" href="https://cisco-foundation-ai.github.io/vulnerability-localization-benchmark" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Website">WEBSITE</a>
+									</span>
+								</div>
+							</div>
+						</div>
+
+						<div class="col-lg-12">
+							<div class="talk my-2 pl-2" data-year="2026">
+								<span class="papertitle"><a href="https://arxiv.org/abs/2606.19605" target="_blank"> FAPO: Fully Automated Prompt Optimization of Multi-Step LLM Pipelines </a></span><br>
+								<div class="d-flex align-items-end">
+									<span class="authors"> Paul Kassianik, Baturay Saglam, Huaibo Zhao, Blaine Nelson, <span class="thisauthor"> Supriti Vijay</span>, Aman Priyanshu, Amin Karbasi </span>
+									<span class="ml-auto tagspan">
+										<a class="tag" href="https://arxiv.org/pdf/2606.19605" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Paper PDF">PDF</a><span class="tagsep">●</span>
+										<a class="tag" href="https://arxiv.org/abs/2606.19605" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Paper Abstract">ABS</a>
+									</span>
+								</div>
+							</div>
+						</div>
+
+						<div class="col-lg-12">
+							<div class="talk my-2 pl-2" data-year="2026">
+								<span class="papertitle"><a href="https://arxiv.org/abs/2601.21051" target="_blank"> Llama-3.1-FoundationAI-SecurityLLM-Reasoning-8B Technical Report </a></span><br>
+								<div class="d-flex align-items-end">
+									<span class="authors"> Zhuoran Yang, Ed Li, Jianliang He, Aman Priyanshu, Baturay Saglam, Paul Kassianik, ..., <span class="thisauthor"> Supriti Vijay</span>, ..., Amin Karbasi </span>
+									<span class="ml-auto tagspan">
+										<a class="tag" href="https://arxiv.org/pdf/2601.21051" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Paper PDF">PDF</a><span class="tagsep">●</span>
+										<a class="tag" href="https://arxiv.org/abs/2601.21051" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Paper Abstract">ABS</a><span class="tagsep">●</span>
+										<a class="tag" href="https://huggingface.co/fdtn-ai/Foundation-Sec-8B-Reasoning" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Model Weights">MODEL</a>
+									</span>
+								</div>
+							</div>
+						</div>
+
+						<div class="col-lg-12">
+							<div class="talk my-2 pl-2" data-year="2025">
+								<span class="papertitle"><a href="https://arxiv.org/abs/2511.07581" target="_blank"> Think Before You Retrieve: Learning Test-Time Adaptive Search with Small Language Models </a></span><br>
+								<div class="d-flex align-items-end">
+									<span class="authors"><span class="thisauthor"> Supriti Vijay</span>, Aman Priyanshu, Anu Vellore, Baturay Saglam, Amin Karbasi </span>
+									<span class="ml-auto tagspan">
+										<a class="tag" href="https://arxiv.org/pdf/2511.07581" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Paper PDF">PDF</a><span class="tagsep">●</span>
+										<a class="tag" href="https://arxiv.org/abs/2511.07581" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Paper Abstract">ABS</a><span class="tagsep">●</span>
+										<a class="tag" href="https://www.youtube.com/watch?v=Pj8yTn6CF2Y" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Talk Video">TALK</a>
+									</span>
+								</div>
+							</div>
+						</div>
+
+						<div class="col-lg-12">
+							<div class="talk my-2 pl-2" data-year="2025">
+								<span class="papertitle"><a href="https://arxiv.org/abs/2508.01059" target="_blank"> Llama-3.1-FoundationAI-SecurityLLM-8B-Instruct Technical Report </a></span><br>
+								<div class="d-flex align-items-end">
+									<span class="authors"> Sajana Weerawardhena, Paul Kassianik, Blaine Nelson, Baturay Saglam, Anu Vellore, Aman Priyanshu, <span class="thisauthor"> Supriti Vijay</span>, ..., Amin Karbasi </span>
+									<span class="ml-auto tagspan">
+										<a class="tag" href="https://arxiv.org/pdf/2508.01059" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Paper PDF">PDF</a><span class="tagsep">●</span>
+										<a class="tag" href="https://huggingface.co/fdtn-ai/Foundation-Sec-8B-Instruct" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Model Weights">MODEL</a>
+									</span>
+								</div>
+							</div>
+						</div>
+					</div>
 
 					<div class="pt-4">
 						<h4><b>NLP + Privacy</b></h4>
 					</div>
 					<div class="row">
 						<div class="col-lg-12">
-							<div class="talk my-2 pl-2">
-								<span class="papertitle"><a href="https://arxiv.org/pdf/2305.15008" target="_blank"> FRACTURED-SORRY-Bench: Framework for Revealing Attacks in Conversational Turns Undermining Refusal
+							<div class="talk my-2 pl-2" data-year="2026">
+								<span class="papertitle"><a href="https://arxiv.org/abs/2609.24927" target="_blank"> Et Tu, Brute? Economic Misalignment in Personal AI Agents </a></span><br>
+								<div class="d-flex align-items-end">
+									<span class="authors"> Aman Priyanshu, <span class="thisauthor"> Supriti Vijay</span>, Brian Jabarian, Niloofar Mireshghallah </span>
+									<span class="ml-auto tagspan">
+										<a class="tag" href="https://arxiv.org/pdf/2609.24927" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Paper PDF">PDF</a><span class="tagsep">●</span>
+										<a class="tag" href="https://arxiv.org/abs/2609.24927" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Paper Abstract">ABS</a><span class="tagsep">●</span>
+										<a class="tag" href="https://x.com/SupritiVijay/status/2102944859602768062" target="_blank" data-toggle="tooltip" data-placement="bottom" title="X Post">X POST</a>
+									</span>
+								</div>
+							</div>
+						</div>
+
+						<div class="col-lg-12">
+							<div class="talk my-2 pl-2" data-year="2026">
+								<span class="papertitle"><a href="https://llms-cant-keep-secrets.github.io/" target="_blank"> Does Safety Molt? Evaluating LLM Safety in Multi-Agent Social Environments </a></span><br>
+								<span class="authors"> Aman Priyanshu, <span class="thisauthor"> Supriti Vijay</span>, Esha Pahwa </span>
+								<div class="d-flex">
+									<span class="conf"><b href="#">Proceedings of the ACM Conference on AI and Agentic Systems (CAIS) 2026 &amp; WiML Workshop, NeurIPS 2026</b>
+									</span>
+									<span class="ml-auto tagspan">
+										<a class="tag" href="https://dl.acm.org/doi/pdf/10.1145/3786335.3813173" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Paper PDF">PDF</a><span class="tagsep">●</span>
+										<a class="tag" href="https://llms-cant-keep-secrets.github.io/" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Website">WEBSITE</a><span class="tagsep">●</span>
+										<a class="tag" href="https://www.youtube.com/watch?v=NkQK2cEBHR0" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Talk Video">TALK</a>
+									</span>
+								</div>
+							</div>
+						</div>
+
+						<div class="col-lg-12">
+							<div class="talk my-2 pl-2" data-year="2024">
+								<span class="papertitle"><a href="https://arxiv.org/abs/2408.16163" target="_blank"> FRACTURED-SORRY-Bench: Framework for Revealing Attacks in Conversational Turns Undermining Refusal
 									Efficacy and Defenses over SORRY-Bench</a></span><br>
 								<div class="d-flex">
 									<span class="authors">
 										Aman Priyanshu,<span class="thisauthor"> Supriti Vijay</span></span>
 									<span class="ml-auto tagspan">
-										<a class="tag" href="https://arxiv.org/abs/2408.16163" target="_blank"  data-toggle="tooltip" data-placement="bottom" title="Paper PDF">PDF</a><span class="tagsep">●</span>
+										<a class="tag" href="https://arxiv.org/pdf/2408.16163" target="_blank"  data-toggle="tooltip" data-placement="bottom" title="Paper PDF">PDF</a><span class="tagsep">●</span>
 										<a class="tag" href="https://amanpriyanshu.github.io/FRACTURED-SORRY-Bench/" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Website">WEBSITE</a><span class="tagsep">●</span>
 										<a class="tag" href="https://github.com/AmanPriyanshu/FRACTURED-SORRY-Bench/" target="_blank"  data-toggle="tooltip" data-placement="bottom" title="GitHub">CODE</a><span class="tagsep">●</span>
 										<a class="tag" href="https://huggingface.co/datasets/AmanPriyanshu/FRACTURED-SORRY-Bench" target="_blank"  data-toggle="tooltip" data-placement="bottom" title="Dataset">DATASET</a>
@@ -329,7 +522,7 @@
 
 
 						<div class="col-lg-12">
-							<div class="talk my-2 pl-2">
+							<div class="talk my-2 pl-2" data-year="2023">
 								<span class="papertitle"><a href="https://arxiv.org/pdf/2305.15008" target="_blank"> Are Chatbots Ready for Privacy-Sensitive Applications? An Investigation into Input Regurgitation and Prompt-Induced Sanitization</a></span><br>
 								
 								<div class="d-flex">
@@ -354,7 +547,23 @@
 					<div class="row">
 
 						<div class="col-lg-12">
-							<div class="talk my-2 pl-2">
+							<div class="talk my-2 pl-2" data-year="2026">
+								<span class="papertitle"><a href="https://arxiv.org/abs/2606.14626" target="_blank"> Characterizing Cultural Localization in AI-Generated Stories </a></span><br>
+								<span class="authors"> Shaily Bhatt*, <span class="thisauthor"> Supriti Vijay*</span>, Jeremiah Milbauer, Fernando Diaz </span>
+								<div class="d-flex">
+									<span class="conf"><b href="#">Workshop on Cross-Cultural Considerations in NLP (C3NLP), ACL 2026</b>
+									</span>
+									<span class="ml-auto tagspan">
+										<a class="tag" href="https://arxiv.org/pdf/2606.14626" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Paper PDF">PDF</a><span class="tagsep">●</span>
+										<a class="tag" href="https://arxiv.org/abs/2606.14626" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Paper Abstract">ABS</a><span class="tagsep">●</span>
+										<a class="tag" href="https://x.com/SupritiVijay/status/2072785873729638892" target="_blank" data-toggle="tooltip" data-placement="bottom" title="X Post">X POST</a>
+									</span>
+								</div>
+							</div>
+						</div>
+
+						<div class="col-lg-12">
+							<div class="talk my-2 pl-2" data-year="2025">
 								<span class="papertitle"><a href="papers/Neutral_summaries.pdf" target="_blank"> When Neutral Summaries are not that Neutral: Quantifying Political Neutrality in LLM-Generated News Summaries </a></span><br>
 								<span class="authors"> <span class="thisauthor"> Supriti Vijay</span>, Aman Priyanshu, Ashique R. KhudaBukhsh  </span>
 								<div class="d-flex">
@@ -370,7 +579,7 @@
 						</div>
 
 						<div class="col-lg-12">
-							<div class="talk my-2 pl-2">
+							<div class="talk my-2 pl-2" data-year="2024">
 								<span class="papertitle"><a href="https://aclanthology.org/2024.insights-1.13/" target="_blank"> Can Abstract Meaning Representation Facilitate Fair Legal Judgement Predictions? </a></span><br>
 								<span class="authors"> <span class="thisauthor"> Supriti Vijay</span>, Daniel Hershcovich </span>
 								<div class="d-flex">
@@ -386,7 +595,7 @@
 						</div>
 
 						<div class="col-lg-12">
-							<div class="talk my-2 pl-2">
+							<div class="talk my-2 pl-2" data-year="2024">
 								<span class="papertitle"><a href="https://globalaicultures.github.io/pdf/20_the_silent_curriculum_how_does.pdf" target="_blank"> The Silent Curriculum: How Does LLM Monoculture Shape Educational Content and Its Accessibility </a></span><br>
 								<span class="authors"> Aman Priyanshu,<span class="thisauthor"> Supriti Vijay</span></span>
 								<div class="d-flex">
@@ -403,7 +612,7 @@
 			
 
 						<div class="col-lg-12">
-							<div class="talk my-2 pl-2">
+							<div class="talk my-2 pl-2" data-year="2023">
 								<span class="papertitle"><a href="papers/AI4SG_FBRIM.pdf" target="_blank">F-BRIM: A Semi-Supervised Approach for Bias Mitigation with Activation-Weighted Neuron Regularization</a></span><br>
 								<span class="authors"><span class="thisauthor"> Supriti Vijay*</span>, Aman Priyanshu*, Ashalatha Nayak </span>
 							<div class="d-flex">
@@ -418,7 +627,7 @@
 					</div>
 
 					<div class="col-lg-12">
-						<div class="talk my-2 pl-2">
+						<div class="talk my-2 pl-2" data-year="2021">
 							<span class="papertitle"><a href="https://aclanthology.org/2021.wnut-1.48.pdf" target="_blank">"Something Something Hota Hai!" An Explainable Approach towards Sentiment Analysis on Indian Code-Mixed Data </a></span><br>
 							<span class="authors">Aman Priyanshu*, Sudarshan Sivakumar*, <span class="thisauthor"> Supriti Vijay*</span>, Aleti Vardhan*, Nipuna Chhabra* </span>
 							<div class="d-flex">
@@ -434,7 +643,7 @@
 					</div>
 
 					<div class="col-lg-12">
-						<div class="talk my-2 pl-2">
+						<div class="talk my-2 pl-2" data-year="2021">
 							<span class="papertitle"><a href="papers/Gender_bias.pdf" target="_blank">Detecting Gender Bias using Explainability</a></span><br>
 							<span class="authors">Gauri Gupta*, <span class="thisauthor"> Supriti Vijay*</span>, Krithika Ramesh* </span>
 							<div class="d-flex">
@@ -456,7 +665,7 @@
 
 					<div class="row">
 						<div class="col-lg-12">
-							<div class="talk my-2 pl-2">
+							<div class="talk my-2 pl-2" data-year="2023">
 								<span class="papertitle"><a href="https://arxiv.org/pdf/2307.13192" target="_blank">Counterfactual Explanation Policies in RL</a></span><br>
 								<span class="authors">Shripad V Deshmukh, Srivatsan. R,<span class="thisauthor"> Supriti Vijay</span>, Jayakumar Subramanian, Chirag Agarwal </span>
 							<div class="d-flex">
@@ -473,7 +682,7 @@
 
 
 					<div class="col-lg-12">
-						<div class="talk my-2 pl-2">
+						<div class="talk my-2 pl-2" data-year="2023">
 							<span class="papertitle"><a href="https://arxiv.org/pdf/2211.08653" target="_blank">#maskUp: Selective Attribute Encryption for Sensitive Vocalization for English language on Social Media Platforms </a></span><br>
 							<span class="authors"><span class="thisauthor"> Supriti Vijay*</span>, Aman Priyanshu* </span>
 							<div class="d-flex">
@@ -489,8 +698,8 @@
 					</div>
 
 					<div class="col-lg-12">
-						<div class="talk my-2 pl-2">
-							<span class="papertitle"><a href="https://arxiv.org/pdf/2211.08653" target="_blank">AdaptKeyBERT: An Attention-Based approach towards Few-Shot & Zero-Shot Domain Adaptation of KeyBERT </a></span><br>
+						<div class="talk my-2 pl-2" data-year="2023">
+							<span class="papertitle"><a href="https://arxiv.org/abs/2211.07499" target="_blank">AdaptKeyBERT: An Attention-Based approach towards Few-Shot & Zero-Shot Domain Adaptation of KeyBERT </a></span><br>
 							<span class="authors">Aman Priyanshu*, <span class="thisauthor"> Supriti Vijay*</span> </span>
 							<div class="d-flex">
 								<span class="conf"><b href="#">Eastern European Machine Learning School (EEML) 2023 </b>
@@ -505,7 +714,7 @@
 					</div>
 
 					<div class="col-lg-12">
-						<div class="talk my-2 pl-2">
+						<div class="talk my-2 pl-2" data-year="2022">
 							<span class="papertitle"><a href="https://arxiv.org/pdf/2206.14607" target="_blank">NERDA-Con: Extending NER models for Continual Learning — Integrating Distinct Tasks and Updating Distribution Shifts </a></span><br>
 							<span class="authors"><span class="thisauthor"> Supriti Vijay*</span>, Aman Priyanshu* </span>
 							<div class="d-flex">
@@ -724,6 +933,69 @@
 						
 					
 					<div id="talks" class="subtitle_text">TALKS</div>
+
+					<div class="pb-1">
+						<div class="talk my-2 pl-2">
+							<span class="papertitle"><a href="https://web.stanford.edu/class/msande319/" target="_blank">MS&amp;E 319: Efficient Generative Language Models &mdash; Guest Lecture</a></span><br>
+							<span class="authors">
+								A guest lecture for Stanford's course on efficient generative language models.
+							</span>
+							<div class="d-flex">
+								<span class="conf"><b>Stanford University, 2026</b></span><br>
+								<span class="ml-auto tagspan">
+									<a class="tag" href="https://web.stanford.edu/class/msande319/" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Course Website">COURSE</a>
+								</span>
+							</div>
+						</div>
+					</div>
+
+					<div class="pb-1">
+						<div class="talk my-2 pl-2">
+							<span class="papertitle"><a href="https://x.com/fdtn_ai/status/2084625409975390714" target="_blank">Antares: Foundation Models for Agentic Vulnerability Localization</a></span><br>
+							<span class="authors">
+								A talk on our family of compact models that localize vulnerabilities in real code repositories as autonomous agents.
+							</span>
+							<div class="d-flex">
+								<span class="conf"><b>Black Hat 2026</b></span><br>
+								<span class="ml-auto tagspan">
+									<a class="tag" href="https://x.com/fdtn_ai/status/2084625409975390714" target="_blank" data-toggle="tooltip" data-placement="bottom" title="X Post">X POST</a><span class="tagsep">●</span>
+									<a class="tag" href="https://cisco-foundation-ai.github.io/antares/" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Website">WEBSITE</a>
+								</span>
+							</div>
+						</div>
+					</div>
+
+					<div class="pb-1">
+						<div class="talk my-2 pl-2">
+							<span class="papertitle"><a href="https://www.youtube.com/watch?v=NkQK2cEBHR0" target="_blank">Does Safety Molt? Evaluating LLM Safety in Multi-Agent Social Environments</a></span><br>
+							<span class="authors">
+								A conference talk on how model safety behaviour shifts once models are placed in multi-agent social settings.
+							</span>
+							<div class="d-flex">
+								<span class="conf"><b>ACM Conference on AI and Agentic Systems (CAIS) 2026</b></span><br>
+								<span class="ml-auto tagspan">
+									<a class="tag" href="https://www.youtube.com/watch?v=NkQK2cEBHR0" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Video">VIDEO</a>
+								</span>
+							</div>
+						</div>
+					</div>
+
+					<div class="pb-1">
+						<div class="talk my-2 pl-2">
+							<span class="papertitle"><a href="https://www.youtube.com/watch?v=Pj8yTn6CF2Y" target="_blank">Reason. Search. Retrieve. Repeat. Iterative Retrieval for Automating Vulnerable Code Discovery</a></span><br>
+							<span class="authors">
+								A talk on teaching small language models to search adaptively at test time to find vulnerable code.
+							</span>
+							<div class="d-flex">
+								<span class="conf"><b>CAMLIS 2025</b></span><br>
+								<span class="ml-auto tagspan">
+									<a class="tag" href="https://www.youtube.com/watch?v=Pj8yTn6CF2Y" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Video">VIDEO</a><span class="tagsep">●</span>
+									<a class="tag" href="https://arxiv.org/abs/2511.07581" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Paper PDF">PAPER</a>
+								</span>
+							</div>
+						</div>
+					</div>
+
 					<div class="pb-1">
 						<div class="talk my-2 pl-2">
 							<span class="papertitle"><a href="https://www.youtube.com/watch?v=H1iaTQCAlfQ">Women in Stem Series: Leading Women in Cybersecurity</a></span><br>
@@ -840,8 +1112,7 @@
 							</div>
 						</div>
 					</div>
-					
-					
+
 					<div class="row justify-content-center pt-5 pb-3" style="font-size: 0.9rem;">
 						<div>
 						<a target="_blank" href="https://github.com/SebastinSanty/minimal-research-theme" style="text-decoration: underline;">Grab this theme</a><span class="tagseparticle">◦</span>
@@ -860,6 +1131,108 @@
                 navbar.classList.remove('scrolled');
             }
         });
+
+        (function () {
+            const navbar = document.querySelector('.navbar');
+            const toggle = document.querySelector('.nav-toggle');
+            const closeBtn = document.querySelector('.nav-close');
+            const backdrop = document.querySelector('.nav-backdrop');
+            const drawer = document.getElementById('navLinks');
+
+            function openMenu() {
+                navbar.classList.add('nav-open');
+                backdrop.classList.add('show');
+                document.body.classList.add('nav-open-lock');
+                toggle.setAttribute('aria-expanded', 'true');
+            }
+
+            function closeMenu() {
+                navbar.classList.remove('nav-open');
+                backdrop.classList.remove('show');
+                document.body.classList.remove('nav-open-lock');
+                toggle.setAttribute('aria-expanded', 'false');
+            }
+
+            toggle.addEventListener('click', function () {
+                navbar.classList.contains('nav-open') ? closeMenu() : openMenu();
+            });
+
+            closeBtn.addEventListener('click', closeMenu);
+            backdrop.addEventListener('click', closeMenu);
+
+            // Jumping to a section should dismiss the drawer
+            drawer.querySelectorAll('.nav-link').forEach(function (link) {
+                link.addEventListener('click', closeMenu);
+            });
+
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape') closeMenu();
+            });
+
+            // Don't leave the drawer open once the links go horizontal (must match the CSS breakpoint)
+            window.addEventListener('resize', function () {
+                if (window.innerWidth >= 992) closeMenu();
+            });
+        })();
+
+        // Publications year filter: one pill per year found in data-year, plus "All".
+        // Sections with no papers for the chosen year are hidden along with their heading.
+        (function () {
+            var bar = document.getElementById('yearFilter');
+            var papers = document.getElementById('papers');
+            var end = document.getElementById('research_exp');
+            if (!bar || !papers || !end) return;
+
+            var entries = [];
+            var el = papers.nextElementSibling;
+            while (el && el !== end) {
+                entries.push(el);
+                el = el.nextElementSibling;
+            }
+            var items = [];
+            entries.forEach(function (node) {
+                node.querySelectorAll('[data-year]').forEach(function (t) { items.push(t); });
+            });
+
+            var years = [];
+            items.forEach(function (t) {
+                var y = t.getAttribute('data-year');
+                if (years.indexOf(y) === -1) years.push(y);
+            });
+            years.sort(function (a, b) { return b - a; });
+
+            function show(year) {
+                items.forEach(function (t) {
+                    var col = t.parentElement;
+                    col.style.display = (year === 'all' || t.getAttribute('data-year') === year) ? '' : 'none';
+                });
+                // Each section is a heading block followed by a .row of papers
+                entries.forEach(function (node) {
+                    if (!node.classList.contains('row')) return;
+                    var visible = Array.prototype.some.call(node.querySelectorAll('[data-year]'), function (t) {
+                        return t.parentElement.style.display !== 'none';
+                    });
+                    node.style.display = visible ? '' : 'none';
+                    var heading = node.previousElementSibling;
+                    if (heading && heading.classList.contains('pt-4')) heading.style.display = visible ? '' : 'none';
+                });
+                bar.querySelectorAll('button').forEach(function (b) {
+                    var on = b.getAttribute('data-filter') === year;
+                    b.classList.toggle('active', on);
+                    b.setAttribute('aria-pressed', on ? 'true' : 'false');
+                });
+            }
+
+            ['all'].concat(years).forEach(function (y) {
+                var b = document.createElement('button');
+                b.type = 'button';
+                b.setAttribute('data-filter', y);
+                b.textContent = y === 'all' ? 'All' : y;
+                b.addEventListener('click', function () { show(y); });
+                bar.appendChild(b);
+            });
+            show('all');
+        })();
     </script>
 		<script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
 		<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
@@ -917,14 +1290,111 @@
     gap: 15px;
 }
 
-/* Mobile */
-@media (max-width: 768px) {
-    .navbar { padding: 10px 0; }
-    .navbar .container { flex-direction: column; }
-    .navbar-nav { flex-direction: column; align-items: center; gap: 10px; 
+/* Hamburger + close buttons: desktop hides them */
+.nav-toggle,
+.nav-close {
+    display: none;
+    background: none;
+    border: 0;
+    padding: 6px 10px;
+    font-size: 1.35rem;
+    line-height: 1;
+    color: #800020;
+    cursor: pointer;
+}
 
-		
+.nav-backdrop { display: none; }
+
+/* Mobile + tablet: slide-in drawer on the right.
+   Breakpoint matches Bootstrap's .navbar-expand-lg (992px) — below that Bootstrap
+   stacks .navbar-nav into a column, so the drawer has to own the whole range. */
+@media (max-width: 991.98px) {
+    .navbar { padding: 6px 0; }
+
+    .navbar .container {
+        flex-direction: row;
+        align-items: center;
+        padding: 0 16px;
     }
+
+    .navbar-left { margin-left: 0; }
+
+    .nav-toggle {
+        display: block;
+        margin-left: auto;
+    }
+
+    /* Only one control visible at a time: hamburger swaps for the drawer's × */
+    .navbar.nav-open .nav-toggle { visibility: hidden; }
+
+    .nav-close {
+        display: block;
+        align-self: flex-end;
+        margin-bottom: 10px;
+    }
+
+    /* The drawer itself */
+    .nav-links-wrap {
+        position: fixed;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        width: 66%;
+        max-width: 280px;
+        margin: 0 !important;
+        padding: 18px 22px;
+        display: flex;
+        flex-direction: column;
+        background-color: #fbfbfb;
+        box-shadow: -2px 0 14px rgba(0, 0, 0, 0.15);
+        transform: translateX(100%);
+        transition: transform 0.28s ease;
+        z-index: 1101;
+        overflow-y: auto;
+    }
+
+    .navbar.nav-open .nav-links-wrap { transform: translateX(0); }
+
+    .nav-links-wrap .navbar-nav {
+        flex-direction: column;
+        align-items: flex-start;
+        margin-right: 0;
+        gap: 0;
+        width: 100%;
+    }
+
+    .nav-links-wrap .navbar-nav .nav-item { width: 100%; }
+
+    .nav-links-wrap .navbar-nav h6 { margin-bottom: 0; }
+
+    /* Bigger tap targets */
+    .nav-links-wrap .nav-link {
+        display: block;
+        padding: 12px 0;
+        font-size: 1rem;
+    }
+
+    /* Tap-anywhere-else to dismiss */
+    .nav-backdrop {
+        display: block;
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.35);
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 0.28s ease, visibility 0.28s ease;
+        z-index: 1099;
+    }
+
+    .nav-backdrop.show {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    /* Bar stays readable once the drawer is out */
+    .navbar.nav-open { background-color: rgba(245, 245, 245, 0.95); }
+
+    body.nav-open-lock { overflow: hidden; }
 }
 
 
@@ -1085,6 +1555,13 @@
 		.tagspan {
 			text-align: right;
 		}
+
+		/* Keep the tag row on one line when it shares a row with a long author list */
+		.d-flex > .tagspan {
+			flex-shrink: 0;
+			white-space: nowrap;
+			padding-left: 16px;
+		}
 		/* .headtag:hover {
 		color: #5028a1;
 		} */
@@ -1184,6 +1661,85 @@
 			text-decoration: none;
 		}
 
+		/* Scannable one-line summary of research interests, set off from the prose */
+		.tldr {
+			border-left: 2px solid #ddd;
+			padding-left: 12px;
+			color: #505050;
+		}
+
+		/* Notion-style callout boxes: grey for communities, maroon for the personal aside */
+		.callout {
+			background-color: #f2f2f0;
+			border: 1px solid #e2e2df;
+			border-radius: 12px;
+			padding: 18px 22px;
+			margin-top: 0.5rem;
+			margin-bottom: 1rem;
+			font-size: 12.6pt;
+			line-height: 1.55;
+			color: #4a4a4a;
+		}
+
+		/* Publications year filter pills */
+		.year-filter {
+			display: flex;
+			flex-wrap: wrap;
+			gap: 8px;
+			margin-top: 14px;
+		}
+
+		.year-filter button {
+			background: none;
+			border: 1px solid #e2e2df;
+			border-radius: 999px;
+			padding: 3px 14px;
+			font-size: 0.9rem;
+			color: #505050;
+			cursor: pointer;
+			transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+		}
+
+		.year-filter button:hover {
+			border-color: #800020;
+			color: #800020;
+		}
+
+		.year-filter button.active {
+			background-color: #800020;
+			border-color: #800020;
+			color: #fff;
+		}
+
+		/* Emphasised terms in the intro: bold, in the maroon used for the name and headings */
+		.keyterm {
+			font-weight: 600;
+			color: #800020;
+		}
+
+		.callout-maroon {
+			background-color: #fbf1f2;
+			border-color: #f0dcdf;
+			color: #5c4145;
+		}
+
+		.callout-title {
+			font-weight: 400;
+			color: #333;
+			margin-bottom: 12px;
+		}
+
+		.callout-item + .callout-item {
+			margin-top: 12px;
+			padding-top: 12px;
+			border-top: 1px solid #e2e2df;
+		}
+
+		.callout-role {
+			color: #8a8a8a;
+			font-size: 0.95rem;
+		}
+
 		a.paralink:hover {
     text-decoration: underline; 
 }
@@ -1224,12 +1780,31 @@
 		}
 		}
 		@media only screen and (max-width: 600px) {
-		.profilepic {
-			display: none;
-		}
-
 		#instilogos {
 			display: none;
+		}
+		}
+
+		/* Below the lg nav breakpoint the teaser stacks, so the photo sits full-width
+		   between the name block and the intro paragraph instead of in a cramped column. */
+		@media only screen and (max-width: 991.98px) {
+		.row.teaser > [class*="col-"] {
+			flex: 0 0 100%;
+			max-width: 100%;
+		}
+		.row.teaser .text-right {
+			text-align: left !important;
+		}
+		.profilepic {
+			float: none !important;
+			display: block;
+			width: 100%;
+			height: auto;
+			max-height: 240px;
+			object-fit: cover;
+			margin-top: 1rem;
+			margin-right: 0;
+			margin-bottom: 0.5rem;
 		}
 		}
 		
